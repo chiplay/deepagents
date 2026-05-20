@@ -1,5 +1,18 @@
 # Deep Agents Code Changelog
 
+## [0.1.3](https://github.com/langchain-ai/deepagents/compare/deepagents-code==0.1.2...deepagents-code==0.1.3) (2026-05-20)
+
+
+### Features
+
+* **code:** float unauthorized MCP servers to top and prompt before reconnect ([#3493](https://github.com/langchain-ai/deepagents/issues/3493)) ([2d66580](https://github.com/langchain-ai/deepagents/commit/2d665804131961dfa7e2849248047deec818e4ef))
+* **code:** in-TUI MCP OAuth login with auto-refresh ([#3469](https://github.com/langchain-ai/deepagents/issues/3469)) ([20e38b8](https://github.com/langchain-ai/deepagents/commit/20e38b8ebd8d9aa4697334432f7832a0a07aea3a))
+
+
+### Bug Fixes
+
+* **code:** token-safe MCP OAuth login error handling and loopback edge cases ([#3492](https://github.com/langchain-ai/deepagents/issues/3492)) ([6199c71](https://github.com/langchain-ai/deepagents/commit/6199c71d6056a603a261b33b99ca3c421670ea4f))
+
 ## [0.1.2](https://github.com/langchain-ai/deepagents/compare/deepagents-code==0.1.1...deepagents-code==0.1.2) (2026-05-19)
 
 ### Features
