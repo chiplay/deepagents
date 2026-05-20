@@ -1,0 +1,10 @@
+{
+  "name": "deploy-subtext-coding-agent-scripts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sandbox-side scripts for the deploy-subtext-coding-agent recipe.",
+  "dependencies": {
+    "@fullstory/subtext-tunnel": "^0.1.17"
+  }
+}

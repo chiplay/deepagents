@@ -1,0 +1,23 @@
+[agent]
+name = "deploy-subtext-coding-agent"
+model = "anthropic:claude-sonnet-4-6"
+# Swap to "anthropic:claude-opus-4-7" for tougher tasks (~10x cost).
+
+[sandbox]
+provider = "langsmith"
+# Snapshot key in your LangSmith workspace. Anything not already in your
+# workspace works; deepagents creates the snapshot from `image` below on
+# first deploy and reuses it on subsequent deploys (so bump the suffix if
+# you want a fresh snapshot from a new image tag).
+template = "subtext-coding-agent"
+# Custom snapshot image baked from sandbox/Dockerfile. It contains:
+#   - python3 + PyYAML (for scripts/upload_sightmap.py)
+#   - the recipe's helper scripts at /workspace/scripts/
+#   - a placeholder static page at /workspace/web/index.html (served by Phase 2)
+# Build + push via `./sandbox/build-and-push.sh` (see sandbox/Dockerfile for
+# customization to bake your own app in).
+#
+# Why a custom image: the LangSmith sandbox is a Firecracker microVM that
+# doesn't inherit env vars or files from the LangGraph deployment runtime, so
+# anything the agent needs in the shell must live in the snapshot itself.
+image = "ghcr.io/<your-gh-user>/deploy-subtext-coding-agent-sandbox:dev"
