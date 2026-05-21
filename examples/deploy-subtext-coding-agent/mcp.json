@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "subtext": {
+      "type": "http",
+      "url": "https://api.fullstory.com/mcp/subtext",
+      "headers": { "Authorization": "Bearer ${SUBTEXT_API_KEY}" }
+    }
+  }
+}
